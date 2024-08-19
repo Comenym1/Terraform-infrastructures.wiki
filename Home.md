@@ -1,11 +1,11 @@
-# A repository containing terraform scripts for deploying infrastructures in COMENYM projects
+# Terraform scripts for deploying infrastructures in COMENYM project.
 
 ## Resources include: 
-App services
-Databases
-Storage Account
-Azure Kubernetes
-Azure Virtual Network.
+* App services
+* Databases
+* Storage Account
+* Azure Kubernetes
+* Azure Virtual Network.
 
 
 ## Naming Convention: projectname + Resourceshortname all in lower case

@@ -6,6 +6,7 @@
 * Storage Account
 * Azure Kubernetes
 * Azure Virtual Network.
+* Azure Keyvault
 
 
 ## Naming Convention: 

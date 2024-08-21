@@ -13,5 +13,9 @@
 * projectname + Resourceshortname all in lower case
 * examples: comenym1VM or comenym1frontend or comenym1backend or comenym1sql or comenym1vnet
 
-## Resoure group name
+## Resource group name
 * comenym1RG
+
+## .Gitignore
+* After initializing terraform init
+* kindly keep your lock files in .gitgnore, so that it is not pushed to this repository or your branch
